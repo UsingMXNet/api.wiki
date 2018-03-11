@@ -1,1 +1,0 @@
-# MXNet Developer Guide
